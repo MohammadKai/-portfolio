@@ -12,7 +12,8 @@ import { motion } from 'framer-motion';
 
 export default function ContactSection() {
     return (
-        <div className="min-h-screen flex items-center justify-center bg-gradient-to-r from-purple-100 to-indigo-200 px-4 scroll-smooth">
+        <div id="contact"
+        className="min-h-screen flex items-center justify-center bg-gradient-to-r from-purple-100 to-indigo-200 px-4 scroll-smooth">
             <motion.div
                 initial={{ opacity: 0, y: 100 }}
                 whileInView={{ opacity: 1, y: 0 }}

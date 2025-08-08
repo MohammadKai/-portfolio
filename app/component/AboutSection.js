@@ -57,8 +57,14 @@ export default function AboutSection() {
                 {/* RIGHT: Info */}
                 <div className="flex-1 md:pl-6">
                     <p className="text-gray-800 text-lg mb-4 leading-relaxed">
-                        I am a Full Stack Developer based in India. I have a background in Information Technology and I’m passionate about building responsive web apps using modern technologies. I love improving my skills, and working on real-time projects involving{' '}
-                        <strong>frontend, backend, and full-stack development</strong>.
+                        Motivated and detail-oriented software developer with hands-on experience in
+                        building responsive web applications using Next.js, React.js, and Tailwind CSS.
+                        Skilled in front-end development and gaining full-stack proficiency through
+                        projects involving <strong>MySQL, Node.js, Express.js, and ShadCN UI</strong> . Experienced with
+                        tools like <strong>VS Code, Git, GitHub, MySQL Workbench, and Thunder Client</strong> . A
+                        collaborative team player with a strong passion for solving real-world problems and
+                        continuous learning in software development.
+
                     </p>
 
                     <p className="text-sm text-gray-700 mb-2">

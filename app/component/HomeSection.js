@@ -19,7 +19,7 @@ export default function HomeSection() {
                     initial={{ opacity: 0, y: 50 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.8, ease: 'easeOut' }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: false, amount: 0. }}
                 >
                     <h1 className="text-5xl md:text-6xl font-bold text-gray-800 mb-4">
                         Hi There, 👋
